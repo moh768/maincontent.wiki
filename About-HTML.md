@@ -1,0 +1,1 @@
+HTML is a web design language used to develop web pages. HTML can be edited in multiple softwares such as notepad++, brackets etc.
